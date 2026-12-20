@@ -1,0 +1,441 @@
+cliente_id,frecuencia_compras_mes,ticket_promedio_usd,dias_desde_ultima_compra,num_categorias_distintas,porcentaje_compras_con_descuento,num_devoluciones_año,horas_navegacion_semana,num_reviews_escritos,tasa_abandono_carrito,arquetipo_simulado
+C0001,7.2,42.12,3,11,0.45,2,13.3,39,0.19,Comprador leal frecuente
+C0002,3.9,30.22,81,7,0.75,1,13.7,4,0.57,Cazador de ofertas
+C0003,1.4,45.11,167,3,0.29,1,0.5,0,0.75,Cliente dormido
+C0004,13.7,60.1,2,13,0.46,4,7.4,12,0.12,Comprador leal frecuente
+C0005,1.9,100.57,224,1,0.53,1,0.5,1,0.43,Cliente dormido
+C0006,0.5,26.49,242,3,0.46,0,0.5,2,0.57,Cliente dormido
+C0007,10.4,51.73,3,11,0.11,4,19.8,8,0.13,Comprador leal frecuente
+C0008,2.5,25.84,73,1,0.76,1,17.6,9,0.44,Cazador de ofertas
+C0009,3.0,30.0,50,4,0.8,1,12.0,340,0.6,Error de captura
+C0010,10.2,111.49,8,5,0.3,6,22.5,16,0.14,Comprador impulsivo devolvedor
+C0011,12.9,81.5,18,8,0.39,3,12.5,33,0.33,Comprador leal frecuente
+C0012,4.0,34.59,57,8,0.71,0,13.6,5,0.33,Cazador de ofertas
+C0013,7.7,81.49,2,3,0.0,0,17.1,37,0.17,Comprador leal frecuente
+C0014,5.1,111.28,31,12,0.32,7,13.4,16,0.59,Comprador impulsivo devolvedor
+C0015,1.4,5.0,134,1,0.17,1,2.9,2,0.73,Cliente dormido
+C0016,2.4,55.69,22,4,0.88,3,22.7,1,0.58,Cazador de ofertas
+C0017,4.0,300.0,20,5,1.8,1,6.0,9,0.12,Error de captura
+C0018,15.6,37.23,2,9,0.6,1,13.0,42,0.18,Comprador leal frecuente
+C0019,3.7,13.62,108,6,0.77,0,6.1,8,0.59,Cazador de ofertas
+C0020,4.2,435.03,13,9,0.12,0,7.1,8,0.25,Cliente premium
+C0021,1.7,6.09,35,7,0.59,2,14.4,6,0.61,Cazador de ofertas
+C0022,4.1,154.2,1,6,0.28,1,14.7,19,0.03,Cliente premium
+C0023,6.2,109.84,1,7,0.63,1,19.2,5,0.53,Cazador de ofertas
+C0024,9.8,62.65,10,10,0.18,3,21.0,21,0.17,Comprador leal frecuente
+C0025,2.8,291.09,8,4,0.0,2,10.1,10,0.17,Cliente premium
+C0026,5.4,281.23,10,7,0.0,0,7.0,12,0.13,Cliente premium
+C0027,1.1,22.18,23,4,0.79,0,15.5,25,0.18,Cazador de ofertas
+C0028,10.7,67.84,6,8,0.4,1,15.5,23,0.16,Comprador leal frecuente
+C0029,8.0,430.0,5,5,0.15,9,28.0,2,0.4,Atípico real
+C0030,2.0,58.52,68,9,0.77,1,13.4,7,0.58,Cazador de ofertas
+C0031,0.8,54.09,303,2,0.22,0,2.2,1,0.6,Cliente dormido
+C0032,2.0,33.54,154,1,0.38,1,2.8,2,0.58,Cliente dormido
+C0033,3.3,220.51,46,4,0.0,2,6.7,11,0.35,Cliente premium
+C0034,8.7,194.69,24,9,0.39,6,30.0,14,0.12,Comprador impulsivo devolvedor
+C0035,6.6,82.46,1,4,0.24,5,21.7,15,0.5,Comprador impulsivo devolvedor
+C0036,1.6,25.18,42,6,0.72,2,8.8,5,0.67,Cazador de ofertas
+C0037,15.0,79.55,2,10,0.48,2,19.3,37,0.23,Comprador leal frecuente
+C0038,6.6,116.03,41,1,0.0,0,8.5,9,0.11,Cliente premium
+C0039,4.0,75.71,29,5,0.8,1,14.4,1,0.54,Cazador de ofertas
+C0040,11.1,93.97,20,7,0.5,0,21.0,28,0.29,Comprador leal frecuente
+C0041,9.3,157.5,34,10,0.55,9,18.1,11,0.39,Comprador impulsivo devolvedor
+C0042,4.0,146.89,45,3,0.28,1,5.3,15,0.15,Cliente premium
+C0043,9.7,45.91,8,8,0.36,1,12.2,27,0.24,Comprador leal frecuente
+C0044,2.5,36.29,53,3,1.0,2,11.2,0,0.58,Cazador de ofertas
+C0045,4.1,437.04,22,6,0.09,1,7.4,1,0.21,Cliente premium
+C0046,1.8,28.67,81,2,0.53,2,3.3,3,0.53,Cazador de ofertas
+C0047,7.9,74.8,10,10,0.45,0,29.0,33,0.19,Comprador leal frecuente
+C0048,0.8,111.88,268,1,0.45,0,2.4,0,0.37,Cliente dormido
+C0049,3.2,34.4,12,1,0.61,3,13.9,5,0.55,Cazador de ofertas
+C0050,10.5,117.29,4,7,0.24,5,10.8,20,0.67,Comprador impulsivo devolvedor
+C0051,7.7,162.76,19,7,0.18,6,19.4,22,0.43,Comprador impulsivo devolvedor
+C0052,1.7,24.06,75,3,0.77,2,6.2,0,0.62,Cazador de ofertas
+C0053,6.3,335.97,32,7,0.15,3,3.0,10,0.11,Cliente premium
+C0054,1.5,474.31,16,6,0.12,2,2.5,8,0.07,Cliente premium
+C0055,3.5,26.33,55,7,0.73,3,14.3,7,0.47,Cazador de ofertas
+C0056,2.9,28.41,24,2,0.91,3,18.5,1,0.43,Cazador de ofertas
+C0057,0.5,61.36,211,2,0.09,1,1.7,2,0.88,Cliente dormido
+C0058,1.1,5.0,5,2,0.28,2,1.6,0,0.68,Cliente dormido
+C0059,2.6,33.95,58,4,0.88,1,8.1,1,0.62,Cazador de ofertas
+C0060,1.3,94.48,242,2,0.37,0,2.0,0,0.68,Cliente dormido
+C0061,1.9,270.75,16,2,0.03,2,5.5,10,0.09,Cliente premium
+C0062,2.9,53.92,1,5,0.8,0,1.9,5,0.59,Cazador de ofertas
+C0063,0.5,5.0,233,3,0.12,0,1.0,1,0.79,Cliente dormido
+C0064,3.0,137.04,11,5,0.3,10,13.3,19,0.39,Comprador impulsivo devolvedor
+C0065,1.3,87.74,228,1,0.1,0,0.8,2,0.45,Cliente dormido
+C0066,0.5,6.0,300,1,1.0,0,30.0,0,1.0,Atípico real
+C0067,2.5,37.35,52,5,0.71,1,9.6,8,0.58,Cazador de ofertas
+C0068,14.2,67.2,11,11,0.41,0,20.1,22,0.15,Comprador leal frecuente
+C0069,12.0,60.0,-7,10,0.3,2,15.0,20,0.2,Error de captura
+C0070,1.1,247.89,23,6,0.14,0,4.9,9,0.14,Cliente premium
+C0071,2.0,5.0,1,4,0.79,2,21.2,1,0.81,Cazador de ofertas
+C0072,6.1,138.55,3,9,0.49,6,15.8,5,0.62,Comprador impulsivo devolvedor
+C0073,5.2,110.64,16,7,0.32,8,18.0,22,0.32,Comprador impulsivo devolvedor
+C0074,1.3,90.42,308,1,0.08,0,3.0,1,0.83,Cliente dormido
+C0075,2.8,276.05,16,6,0.09,2,5.9,2,0.03,Cliente premium
+C0076,4.2,216.11,38,6,0.05,1,3.2,2,0.25,Cliente premium
+C0077,1.0,75.33,155,1,0.25,0,2.7,4,0.71,Cliente dormido
+C0078,4.8,35.3,50,6,0.68,3,13.2,0,0.43,Cazador de ofertas
+C0079,4.3,22.82,12,3,0.88,2,14.8,9,0.99,Cazador de ofertas
+C0080,4.0,57.85,37,1,0.88,0,13.4,2,0.47,Cazador de ofertas
+C0081,11.2,28.82,6,13,0.23,0,13.0,19,0.08,Comprador leal frecuente
+C0082,6.4,290.1,22,5,0.15,3,3.8,0,0.1,Cliente premium
+C0083,0.5,5.0,340,1,0.95,0,29.5,0,0.98,Atípico real
+C0084,5.2,46.74,34,4,0.65,0,12.8,7,0.64,Cazador de ofertas
+C0085,4.9,301.15,21,6,0.18,0,9.1,0,0.13,Cliente premium
+C0086,2.4,44.53,48,7,0.64,3,14.1,1,0.34,Cazador de ofertas
+C0087,1.6,32.33,85,3,0.91,1,13.1,6,0.61,Cazador de ofertas
+C0088,2.5,45.97,50,3,0.71,1,4.7,4,0.41,Cazador de ofertas
+C0089,13.4,75.18,2,5,0.43,2,21.7,18,0.2,Comprador leal frecuente
+C0090,0.6,60.16,156,1,0.45,0,0.7,1,0.62,Cliente dormido
+C0091,2.4,11.35,27,5,0.81,0,17.6,4,0.78,Cazador de ofertas
+C0092,1.2,38.43,12,1,0.74,2,10.0,4,0.44,Cazador de ofertas
+C0093,1.2,10.2,186,3,0.25,1,0.5,1,0.27,Cliente dormido
+C0094,14.0,176.69,8,7,0.17,7,18.9,19,0.45,Comprador impulsivo devolvedor
+C0095,0.5,15.39,38,5,0.71,0,8.3,0,0.54,Cazador de ofertas
+C0096,6.6,122.13,1,8,0.35,5,20.4,6,0.46,Comprador impulsivo devolvedor
+C0097,20.0,5.0,1,15,1.0,0,30.0,0,0.95,Atípico real
+C0098,3.6,346.26,28,6,0.0,0,3.8,11,0.1,Cliente premium
+C0099,5.8,143.15,1,7,0.28,1,22.3,17,0.43,Comprador impulsivo devolvedor
+C0100,3.6,461.12,52,8,0.48,0,18.7,8,0.07,Cliente premium
+C0101,5.0,19.47,292,2,0.21,2,1.9,4,0.5,Cliente dormido
+C0102,1.0,28.92,44,2,0.72,0,14.4,1,0.61,Cazador de ofertas
+C0103,3.3,25.77,6,1,0.57,1,11.4,7,0.63,Cazador de ofertas
+C0104,18.0,455.0,1,1,0.02,0,2.0,1,0.05,Atípico real
+C0105,1.5,12.0,4,14,1.0,0,2.5,48,0.05,Atípico real
+C0106,9.3,108.13,10,8,0.31,6,21.4,15,0.55,Comprador impulsivo devolvedor
+C0107,8.9,221.46,23,8,0.26,7,20.4,9,0.46,Comprador impulsivo devolvedor
+C0108,3.6,35.49,61,4,0.88,2,15.2,0,0.53,Cazador de ofertas
+C0109,6.3,168.15,3,10,0.13,7,25.3,12,0.49,Comprador impulsivo devolvedor
+C0110,9.1,400.47,31,6,0.09,0,8.3,14,0.1,Cliente premium
+C0111,0.6,37.92,166,3,0.64,0,0.7,1,0.76,Cliente dormido
+C0112,4.4,43.06,64,3,0.7,0,9.2,4,0.63,Cazador de ofertas
+C0113,4.3,56.03,40,6,0.74,3,9.2,3,0.62,Cazador de ofertas
+C0114,10.9,132.16,20,2,0.4,4,26.7,24,0.36,Comprador impulsivo devolvedor
+C0115,0.5,17.52,38,4,0.79,1,4.4,8,0.45,Cazador de ofertas
+C0116,6.9,105.22,1,10,0.32,8,16.8,18,0.49,Comprador impulsivo devolvedor
+C0117,1.8,5.0,173,1,0.04,1,1.6,1,0.61,Cliente dormido
+C0118,3.9,19.68,28,2,0.5,1,10.5,6,0.59,Cazador de ofertas
+C0119,3.6,303.8,14,2,0.83,1,1.3,3,0.1,Cliente premium
+C0120,7.0,55.68,236,3,0.19,1,4.2,3,0.45,Cliente dormido
+C0121,9.0,68.25,11,6,0.51,0,17.6,36,0.32,Comprador leal frecuente
+C0122,3.6,18.1,36,3,0.8,3,1.1,1,0.23,Cazador de ofertas
+C0123,6.0,190.96,37,3,0.08,0,9.6,21,0.12,Cliente premium
+C0124,5.3,166.61,22,3,0.32,6,25.6,14,0.22,Comprador impulsivo devolvedor
+C0125,0.8,43.76,235,4,0.39,0,0.6,1,0.58,Cliente dormido
+C0126,3.8,53.95,121,1,0.85,3,10.1,5,0.58,Cazador de ofertas
+C0127,2.5,26.91,8,11,0.35,2,14.0,6,0.42,Cazador de ofertas
+C0128,5.8,113.49,1,5,0.3,8,17.4,12,0.44,Comprador impulsivo devolvedor
+C0129,8.6,113.95,30,6,0.09,5,13.3,20,0.37,Comprador impulsivo devolvedor
+C0130,6.6,366.43,30,1,0.13,0,7.7,27,0.24,Cliente premium
+C0131,0.6,121.07,290,3,0.47,1,0.5,0,0.74,Cliente dormido
+C0132,6.4,110.19,23,6,0.19,6,14.6,13,0.45,Comprador impulsivo devolvedor
+C0133,2.9,106.18,31,2,0.15,0,8.4,9,0.2,Cliente premium
+C0134,2.4,342.34,27,6,0.0,1,1.9,10,0.06,Cliente premium
+C0135,5.9,81.46,23,3,0.29,7,26.0,10,0.36,Comprador impulsivo devolvedor
+C0136,7.3,31.66,8,12,0.5,3,11.5,34,0.2,Comprador leal frecuente
+C0137,1.3,93.74,155,2,0.08,0,1.3,2,0.71,Cliente dormido
+C0138,1.5,45.64,278,1,0.13,1,1.4,1,0.49,Cliente dormido
+C0139,2.3,84.21,15,3,0.15,8,25.1,14,0.35,Comprador impulsivo devolvedor
+C0140,16.0,64.75,10,10,0.39,4,10.1,5,0.11,Comprador leal frecuente
+C0141,5.9,6.87,20,7,0.27,6,17.2,15,0.51,Comprador impulsivo devolvedor
+C0142,5.1,354.1,23,6,0.08,0,5.5,3,0.28,Cliente premium
+C0143,1.6,60.89,227,3,0.16,1,2.0,3,0.88,Cliente dormido
+C0144,9.4,53.44,17,10,0.6,1,16.5,17,0.16,Comprador leal frecuente
+C0145,6.3,40.14,7,8,0.17,6,15.1,14,0.43,Comprador impulsivo devolvedor
+C0146,5.4,180.44,1,10,0.22,7,23.0,7,0.45,Comprador impulsivo devolvedor
+C0147,3.9,367.26,30,4,0.03,0,7.2,14,0.14,Cliente premium
+C0148,14.1,115.07,11,5,0.36,7,12.8,6,0.34,Comprador impulsivo devolvedor
+C0149,5.3,186.77,20,10,0.03,1,1.1,6,0.08,Cliente premium
+C0150,8.4,48.49,1,10,0.65,1,22.6,32,0.15,Comprador leal frecuente
+C0151,3.5,239.43,26,6,0.12,2,10.1,12,0.14,Cliente premium
+C0152,6.3,186.65,35,6,0.09,0,7.6,11,0.18,Cliente premium
+C0153,2.4,48.59,59,2,0.82,1,9.7,7,0.43,Cazador de ofertas
+C0154,1.5,177.64,19,13,0.32,6,9.9,14,0.58,Comprador impulsivo devolvedor
+C0155,0.7,236.48,1,1,0.07,0,6.2,6,0.3,Cliente premium
+C0156,3.2,12.83,92,5,0.82,2,15.8,4,0.33,Cazador de ofertas
+C0157,2.5,74.36,20,12,0.26,7,16.1,21,0.84,Comprador impulsivo devolvedor
+C0158,8.0,135.59,9,6,0.2,9,9.5,8,0.33,Comprador impulsivo devolvedor
+C0159,6.6,183.67,45,8,0.0,9,5.6,8,0.03,Cliente premium
+C0160,9.8,34.38,4,8,0.51,4,17.2,43,0.18,Comprador leal frecuente
+C0161,11.0,32.85,12,7,0.22,1,19.4,18,0.18,Comprador leal frecuente
+C0162,8.2,33.39,7,12,0.51,1,9.7,9,0.25,Comprador leal frecuente
+C0163,12.4,71.82,2,7,0.38,4,17.1,23,0.19,Comprador leal frecuente
+C0164,1.5,49.52,365,2,0.05,1,4.4,0,0.6,Cliente dormido
+C0165,1.4,80.64,14,11,0.16,3,6.4,28,0.15,Comprador leal frecuente
+C0166,8.5,90.14,13,11,0.11,7,30.0,1,0.47,Comprador impulsivo devolvedor
+C0167,1.5,58.32,159,2,0.44,0,1.5,1,0.61,Cliente dormido
+C0168,11.0,67.56,8,15,0.64,0,13.3,27,0.04,Comprador leal frecuente
+C0169,2.8,36.7,1,3,0.69,1,11.1,6,0.54,Cazador de ofertas
+C0170,6.2,321.31,15,5,0.1,0,7.0,10,0.16,Cliente premium
+C0171,1.0,42.48,210,2,0.21,1,2.6,4,0.52,Cliente dormido
+C0172,12.8,64.19,2,8,0.46,1,23.2,22,0.21,Comprador leal frecuente
+C0173,1.2,53.51,149,1,0.29,1,0.5,2,0.59,Cliente dormido
+C0174,8.6,77.51,34,8,0.34,6,30.0,15,0.36,Comprador impulsivo devolvedor
+C0175,4.5,14.23,4,4,0.75,0,10.5,5,0.67,Cazador de ofertas
+C0176,2.0,362.2,5,7,0.78,2,3.8,5,0.0,Cliente premium
+C0177,17.6,28.2,5,9,0.47,1,16.2,16,0.15,Comprador leal frecuente
+C0178,16.5,63.26,7,11,0.29,1,18.9,39,0.13,Comprador leal frecuente
+C0179,3.2,17.75,20,3,0.74,4,15.4,1,0.56,Cazador de ofertas
+C0180,0.5,98.27,223,6,0.31,2,2.4,0,0.68,Cliente dormido
+C0181,5.1,143.92,19,6,0.24,7,15.0,15,0.39,Comprador impulsivo devolvedor
+C0182,4.6,401.37,27,4,0.0,1,10.7,5,0.06,Cliente premium
+C0183,6.7,404.88,45,4,0.08,1,1.8,9,0.08,Cliente premium
+C0184,4.1,121.27,12,5,0.11,0,0.7,21,0.17,Cliente premium
+C0185,4.3,74.47,72,6,0.57,0,7.3,4,0.55,Cazador de ofertas
+C0186,12.8,36.16,5,10,0.35,1,17.2,38,0.19,Comprador leal frecuente
+C0187,6.0,249.26,34,7,0.09,1,5.7,15,0.0,Cliente premium
+C0188,2.0,35.29,1,6,0.92,0,14.8,4,0.7,Cazador de ofertas
+C0189,7.3,57.27,7,11,0.29,2,16.6,35,0.33,Comprador leal frecuente
+C0190,0.6,33.98,77,3,0.36,0,0.5,3,0.72,Cliente dormido
+C0191,3.8,224.04,22,8,0.22,1,6.6,10,0.23,Cliente premium
+C0192,6.5,163.44,1,5,0.54,3,22.0,13,0.53,Comprador impulsivo devolvedor
+C0193,3.6,115.52,4,6,0.35,9,16.3,7,0.48,Comprador impulsivo devolvedor
+C0194,8.7,41.64,8,6,0.16,8,16.2,0,0.31,Comprador impulsivo devolvedor
+C0195,6.4,82.87,1,6,0.21,7,19.6,7,0.39,Comprador impulsivo devolvedor
+C0196,5.3,81.47,2,8,0.49,2,15.2,20,0.11,Comprador leal frecuente
+C0197,10.9,94.72,1,15,0.28,1,6.8,8,0.26,Comprador leal frecuente
+C0198,3.7,56.76,42,1,0.83,3,10.1,4,0.36,Cazador de ofertas
+C0199,8.4,40.14,4,11,0.4,0,27.1,33,0.23,Comprador leal frecuente
+C0200,3.6,282.32,34,7,0.22,1,1.7,15,0.05,Cliente premium
+C0201,8.1,205.16,12,4,0.2,6,15.0,19,0.4,Comprador impulsivo devolvedor
+C0202,2.6,317.4,32,3,0.17,1,8.8,9,0.18,Cliente premium
+C0203,4.1,26.66,48,6,0.85,1,17.7,1,0.62,Cazador de ofertas
+C0204,2.4,26.25,89,3,0.72,4,16.3,6,0.53,Cazador de ofertas
+C0205,2.7,31.39,45,6,0.63,2,0.5,9,0.57,Cazador de ofertas
+C0206,0.5,22.25,204,2,0.09,1,2.1,0,0.7,Cliente dormido
+C0207,4.1,176.95,14,2,0.06,1,2.6,12,0.32,Cliente premium
+C0208,0.5,61.22,345,4,0.39,0,0.5,3,0.5,Cliente dormido
+C0209,1.0,41.65,54,5,0.53,1,1.6,7,0.49,Cazador de ofertas
+C0210,4.9,337.46,15,4,0.21,1,3.9,18,0.03,Cliente premium
+C0211,1.9,120.27,98,2,0.41,0,1.7,1,0.69,Cliente dormido
+C0212,7.1,103.54,3,5,0.31,6,19.3,12,0.63,Comprador impulsivo devolvedor
+C0213,1.5,26.08,34,4,0.71,2,7.7,7,0.47,Cazador de ofertas
+C0214,4.8,64.52,15,13,0.25,6,23.7,17,0.6,Comprador impulsivo devolvedor
+C0215,4.3,29.65,245,4,0.88,2,9.6,0,0.5,Cazador de ofertas
+C0216,2.8,52.39,12,5,0.57,1,9.2,0,0.3,Cazador de ofertas
+C0217,1.7,44.57,40,5,0.62,3,7.0,6,0.77,Cazador de ofertas
+C0218,2.0,289.2,21,3,0.11,1,5.6,15,0.21,Cliente premium
+C0219,4.8,270.9,47,5,0.08,1,3.6,0,0.09,Cliente premium
+C0220,10.5,49.93,4,8,0.37,3,20.5,7,0.32,Comprador leal frecuente
+C0221,10.0,64.3,13,10,0.44,3,13.8,5,0.35,Comprador leal frecuente
+C0222,12.1,72.6,6,11,0.43,2,14.1,16,0.32,Comprador leal frecuente
+C0223,2.3,37.77,56,3,0.98,1,14.2,2,0.53,Cazador de ofertas
+C0224,19.0,72.36,11,7,0.38,3,16.0,36,0.14,Comprador leal frecuente
+C0225,1.0,99.41,238,2,0.29,1,1.3,0,0.79,Cliente dormido
+C0226,0.5,121.93,260,2,0.43,1,0.6,2,0.35,Cliente dormido
+C0227,19.5,470.0,2,2,0.0,0,1.5,0,0.02,Atípico real
+C0228,12.7,64.14,20,11,0.33,1,15.6,24,0.24,Comprador leal frecuente
+C0229,11.0,70.0,900,9,0.35,2,15.0,22,0.2,Error de captura
+C0230,11.2,136.44,8,14,0.35,0,18.4,30,0.14,Comprador leal frecuente
+C0231,3.3,225.44,23,7,0.16,0,4.1,9,0.16,Cliente premium
+C0232,1.6,266.29,9,6,0.17,0,0.5,10,0.1,Cliente premium
+C0233,0.6,89.97,180,2,0.47,0,2.5,0,0.73,Cliente dormido
+C0234,7.6,50.32,21,10,0.24,2,20.5,19,0.36,Comprador impulsivo devolvedor
+C0235,8.8,89.91,3,10,0.35,2,20.2,15,0.18,Comprador leal frecuente
+C0236,5.8,112.91,4,10,0.53,2,19.8,23,0.16,Comprador leal frecuente
+C0237,2.3,34.75,239,5,0.66,0,15.6,4,0.74,Cazador de ofertas
+C0238,7.2,185.83,12,9,0.2,5,19.6,25,0.69,Comprador impulsivo devolvedor
+C0239,4.4,55.08,6,14,0.29,2,15.8,26,0.07,Comprador leal frecuente
+C0240,17.9,74.49,1,12,0.35,1,20.0,26,0.17,Comprador leal frecuente
+C0241,5.0,207.12,17,7,0.35,7,14.7,20,0.5,Comprador impulsivo devolvedor
+C0242,14.8,37.68,7,9,0.48,0,14.5,33,0.03,Comprador leal frecuente
+C0243,0.7,76.14,247,3,0.18,0,2.5,3,0.4,Cliente dormido
+C0244,1.8,21.12,209,5,0.46,0,0.8,0,0.59,Cliente dormido
+C0245,12.5,62.71,4,5,0.32,7,13.7,9,0.33,Comprador leal frecuente
+C0246,10.9,108.06,10,8,0.15,2,24.5,37,0.11,Comprador leal frecuente
+C0247,1.5,33.04,181,4,0.1,1,2.8,1,0.77,Cliente dormido
+C0248,0.7,58.34,181,1,0.45,0,2.0,3,0.7,Cliente dormido
+C0249,0.5,63.9,136,1,0.37,1,1.2,0,0.41,Cliente dormido
+C0250,3.5,262.73,1,7,0.14,1,1.2,6,0.15,Cliente premium
+C0251,1.8,61.95,13,6,0.67,0,14.6,0,0.82,Cazador de ofertas
+C0252,4.2,35.57,5,5,0.47,1,13.1,6,0.5,Cazador de ofertas
+C0253,1.4,63.52,152,3,0.25,0,2.3,1,0.57,Cliente dormido
+C0254,13.5,120.35,32,9,0.29,4,20.1,30,0.2,Comprador leal frecuente
+C0255,1.6,34.38,178,3,0.47,2,0.8,0,0.37,Cliente dormido
+C0256,0.5,51.3,199,2,0.4,0,0.5,5,0.65,Cliente dormido
+C0257,3.6,310.45,4,4,0.06,1,4.3,10,0.21,Cliente premium
+C0258,4.0,389.37,8,8,0.13,2,3.7,10,0.28,Cliente premium
+C0259,8.3,174.07,17,2,0.18,7,23.7,20,0.36,Comprador impulsivo devolvedor
+C0260,1.4,54.23,202,2,0.47,1,0.5,1,0.63,Cliente dormido
+C0261,0.6,8.0,280,1,1.0,0,30.0,0,0.99,Atípico real
+C0262,6.0,480.0,10,6,0.1,10,25.0,0,0.3,Atípico real
+C0263,0.7,52.49,21,2,0.16,1,2.3,1,0.65,Cliente dormido
+C0264,7.8,77.45,10,11,0.4,2,5.0,37,0.25,Comprador leal frecuente
+C0265,1.0,5.53,169,4,0.43,0,1.7,1,0.78,Cliente dormido
+C0266,3.7,241.21,23,4,0.09,0,5.1,6,0.06,Cliente premium
+C0267,6.8,232.85,34,6,0.28,1,6.1,11,0.03,Cliente premium
+C0268,15.6,109.43,1,8,0.35,2,9.4,23,0.19,Comprador leal frecuente
+C0269,12.1,15.56,13,12,0.08,1,14.9,19,0.28,Comprador leal frecuente
+C0270,15.2,81.51,7,10,0.31,2,15.4,25,0.34,Comprador leal frecuente
+C0271,4.4,298.3,10,9,0.25,1,4.1,8,0.16,Cliente premium
+C0272,4.4,200.97,41,3,0.19,1,4.8,2,0.24,Cliente premium
+C0273,9.0,40.16,8,9,0.52,1,22.9,35,0.2,Comprador leal frecuente
+C0274,4.3,166.74,12,5,0.37,6,16.5,8,0.65,Comprador impulsivo devolvedor
+C0275,6.6,145.08,14,5,0.25,6,24.9,10,0.6,Comprador impulsivo devolvedor
+C0276,1.2,425.13,1,2,0.15,0,6.5,15,0.1,Cliente premium
+C0277,2.7,101.29,20,7,0.12,5,22.7,6,0.36,Comprador impulsivo devolvedor
+C0278,4.8,261.18,13,8,0.01,0,3.6,17,0.17,Cliente premium
+C0279,0.5,110.05,225,3,0.34,1,1.1,2,0.42,Cliente dormido
+C0280,4.3,215.16,27,6,0.2,0,6.0,7,0.02,Cliente premium
+C0281,0.8,18.0,191,2,0.34,3,1.9,2,0.58,Cliente dormido
+C0282,3.2,19.81,109,7,0.71,1,10.5,4,0.6,Cazador de ofertas
+C0283,5.2,195.22,13,6,0.26,7,19.5,12,0.49,Comprador impulsivo devolvedor
+C0284,4.2,18.46,24,7,0.69,2,4.3,0,0.46,Cazador de ofertas
+C0285,1.8,66.83,122,2,0.19,1,2.2,2,0.69,Cliente dormido
+C0286,3.7,55.04,31,3,0.73,4,9.8,5,0.62,Cazador de ofertas
+C0287,12.8,52.68,1,10,0.06,1,23.6,35,0.04,Comprador leal frecuente
+C0288,9.3,53.7,7,15,0.4,4,13.3,28,0.21,Comprador leal frecuente
+C0289,2.2,210.63,19,4,0.19,0,2.8,8,0.16,Cliente premium
+C0290,3.1,23.09,46,7,0.67,2,5.6,1,0.61,Cazador de ofertas
+C0291,4.7,16.77,25,2,0.68,2,10.7,4,0.28,Cazador de ofertas
+C0292,3.6,22.4,19,2,0.58,2,7.3,1,0.74,Cazador de ofertas
+C0293,2.4,356.51,25,2,0.07,3,6.9,6,0.11,Cliente premium
+C0294,5.1,229.98,34,6,0.13,2,7.7,8,0.2,Cliente premium
+C0295,4.8,70.3,1,9,0.29,7,17.0,0,0.4,Comprador impulsivo devolvedor
+C0296,0.7,47.57,179,1,0.37,1,0.5,2,0.84,Cliente dormido
+C0297,5.7,83.42,7,10,0.29,0,15.4,27,0.21,Comprador leal frecuente
+C0298,0.8,18.58,50,4,0.86,1,8.5,4,0.72,Cazador de ofertas
+C0299,3.9,16.47,55,6,0.79,2,11.2,3,0.52,Cazador de ofertas
+C0300,9.4,74.16,2,8,0.04,3,22.1,10,0.07,Comprador leal frecuente
+C0301,7.2,169.23,2,10,0.3,8,16.6,8,0.46,Comprador impulsivo devolvedor
+C0302,0.5,77.94,128,1,0.44,2,0.5,3,0.71,Cliente dormido
+C0303,3.8,200.35,5,6,0.24,2,7.0,0,0.05,Cliente premium
+C0304,3.8,17.16,42,5,0.79,1,15.1,8,0.58,Cazador de ofertas
+C0305,1.4,42.05,258,2,0.35,1,0.5,3,0.89,Cliente dormido
+C0306,6.0,65.37,70,9,0.41,2,13.7,27,0.1,Comprador leal frecuente
+C0307,1.3,99.8,258,3,0.15,0,2.3,2,0.59,Cliente dormido
+C0308,17.5,78.27,9,10,0.49,2,18.8,31,0.24,Comprador leal frecuente
+C0309,6.6,121.8,26,8,0.42,7,18.9,0,0.6,Comprador impulsivo devolvedor
+C0310,0.5,18.0,1,4,0.81,0,9.1,7,0.75,Cazador de ofertas
+C0311,12.6,56.45,3,8,0.54,0,14.9,9,0.28,Comprador leal frecuente
+C0312,5.3,120.55,2,7,0.24,6,25.3,8,0.67,Comprador impulsivo devolvedor
+C0313,3.7,418.91,21,5,0.2,2,18.4,12,0.05,Cliente premium
+C0314,12.2,88.07,6,5,0.46,1,20.1,15,0.26,Comprador leal frecuente
+C0315,7.7,102.82,20,5,0.13,3,21.5,10,0.33,Comprador impulsivo devolvedor
+C0316,7.9,5.0,7,11,0.25,3,17.1,10,0.11,Comprador leal frecuente
+C0317,3.5,253.32,15,7,0.14,1,5.2,1,0.16,Cliente premium
+C0318,3.6,31.92,1,5,0.51,2,7.9,7,0.64,Cazador de ofertas
+C0319,0.5,75.47,219,1,0.1,1,1.2,0,0.69,Cliente dormido
+C0320,9.2,53.05,10,9,0.31,2,14.6,28,0.24,Comprador leal frecuente
+C0321,2.5,21.12,37,5,0.65,2,11.9,6,0.39,Cazador de ofertas
+C0322,3.3,29.89,100,5,0.71,0,22.4,6,0.69,Cazador de ofertas
+C0323,2.2,41.53,54,3,0.73,1,10.2,6,0.43,Cazador de ofertas
+C0324,13.9,74.68,1,8,0.73,3,18.7,18,0.26,Comprador leal frecuente
+C0325,11.8,104.76,5,10,0.41,2,12.5,28,0.33,Comprador leal frecuente
+C0326,5.8,87.57,4,10,0.46,5,21.8,14,0.42,Comprador impulsivo devolvedor
+C0327,3.5,14.17,101,4,0.96,2,18.1,6,0.56,Cazador de ofertas
+C0328,7.8,117.0,1,8,0.28,5,12.9,15,0.26,Comprador impulsivo devolvedor
+C0329,12.8,30.52,2,7,0.41,1,21.5,28,0.18,Comprador leal frecuente
+C0330,9.2,66.41,9,12,0.46,2,25.5,7,0.22,Comprador leal frecuente
+C0331,0.5,46.75,130,4,0.31,0,3.1,0,0.52,Cliente dormido
+C0332,12.9,321.52,1,1,0.0,1,9.8,6,0.09,Cliente premium
+C0333,8.1,126.92,16,4,0.25,6,21.0,17,0.42,Comprador impulsivo devolvedor
+C0334,5.8,317.47,48,11,0.18,1,0.5,13,0.08,Cliente premium
+C0335,3.2,63.93,52,6,0.56,2,7.9,6,0.57,Cazador de ofertas
+C0336,6.2,169.98,13,9,0.03,0,2.2,1,0.23,Cliente premium
+C0337,5.2,259.12,19,5,0.1,1,8.2,8,0.16,Cliente premium
+C0338,3.0,44.6,19,5,0.51,1,4.4,3,0.54,Cazador de ofertas
+C0339,0.8,72.94,266,2,0.23,0,0.6,0,0.5,Cliente dormido
+C0340,4.1,44.58,59,4,0.62,3,11.6,5,0.49,Cazador de ofertas
+C0341,1.0,55.79,223,2,0.36,0,2.6,3,0.47,Cliente dormido
+C0342,3.7,33.08,35,5,0.72,2,8.4,3,0.5,Cazador de ofertas
+C0343,6.0,197.9,13,4,0.06,0,7.0,14,0.3,Cliente premium
+C0344,4.1,38.22,19,1,0.73,0,6.6,7,0.83,Cazador de ofertas
+C0345,9.2,133.25,11,9,0.36,8,14.9,13,0.72,Comprador impulsivo devolvedor
+C0346,3.9,158.77,14,4,0.37,7,16.3,25,0.4,Comprador impulsivo devolvedor
+C0347,7.5,97.71,9,12,0.29,0,25.1,44,0.11,Comprador leal frecuente
+C0348,2.5,46.78,160,3,0.38,2,3.0,0,0.43,Cliente dormido
+C0349,6.7,58.53,9,8,0.45,2,27.1,11,0.4,Comprador impulsivo devolvedor
+C0350,1.1,74.26,138,3,0.17,0,3.1,2,0.64,Cliente dormido
+C0351,12.6,84.17,6,11,0.4,1,18.8,17,0.31,Comprador leal frecuente
+C0352,10.6,45.25,8,10,0.5,3,13.8,24,0.03,Comprador leal frecuente
+C0353,3.0,79.13,6,9,0.68,0,5.8,26,0.22,Comprador leal frecuente
+C0354,1.2,109.63,205,7,0.24,0,2.2,4,0.73,Cliente dormido
+C0355,6.1,92.06,17,2,0.16,4,21.5,16,0.45,Comprador impulsivo devolvedor
+C0356,14.7,60.68,9,9,0.05,3,8.4,16,0.29,Comprador leal frecuente
+C0357,2.0,15.0,5,15,0.98,0,3.0,50,0.1,Atípico real
+C0358,2.8,122.17,5,5,0.2,7,14.3,13,0.48,Comprador impulsivo devolvedor
+C0359,1.1,35.91,31,2,0.35,1,1.6,2,0.41,Cliente dormido
+C0360,10.2,122.07,32,3,0.2,5,16.0,12,0.35,Comprador impulsivo devolvedor
+C0361,15.4,68.96,19,10,0.38,3,16.7,26,0.1,Comprador leal frecuente
+C0362,7.8,68.98,3,6,0.4,0,12.1,21,0.19,Comprador leal frecuente
+C0363,4.0,253.54,13,7,0.13,0,19.6,4,0.08,Cliente premium
+C0364,3.3,36.02,1,5,0.91,1,12.8,0,0.57,Cazador de ofertas
+C0365,12.3,52.66,6,12,0.23,3,11.6,11,0.14,Comprador leal frecuente
+C0366,16.2,29.88,6,6,0.37,5,13.9,24,0.3,Comprador leal frecuente
+C0367,0.7,38.65,49,1,0.15,1,1.2,2,0.68,Cliente dormido
+C0368,11.1,58.46,9,5,0.33,2,7.0,20,0.31,Comprador leal frecuente
+C0369,3.9,341.76,30,1,0.11,1,5.3,15,0.32,Cliente premium
+C0370,2.5,24.71,15,5,1.0,4,7.0,10,0.58,Cazador de ofertas
+C0371,1.4,51.49,87,1,0.77,3,9.4,3,0.44,Cazador de ofertas
+C0372,5.5,495.0,8,4,0.05,10,22.0,1,0.25,Atípico real
+C0373,3.1,34.36,10,7,0.8,2,10.2,1,0.71,Cazador de ofertas
+C0374,3.7,51.59,59,4,0.78,0,15.7,4,0.61,Cazador de ofertas
+C0375,14.6,76.92,7,8,0.14,2,16.1,37,0.42,Comprador leal frecuente
+C0376,3.9,9.94,23,4,0.86,0,10.6,5,0.48,Cazador de ofertas
+C0377,9.3,66.34,1,11,0.26,2,14.1,32,0.0,Comprador leal frecuente
+C0378,8.2,141.88,23,4,0.31,7,25.1,7,0.28,Comprador impulsivo devolvedor
+C0379,2.9,29.31,50,4,0.79,2,10.9,0,0.51,Cazador de ofertas
+C0380,0.7,11.66,176,3,0.34,1,3.4,3,0.59,Cliente dormido
+C0381,0.8,6.88,97,3,0.98,2,3.3,1,0.7,Cazador de ofertas
+C0382,0.8,75.71,273,1,0.33,0,1.9,1,0.08,Cliente dormido
+C0383,9.2,11.1,2,12,0.55,3,21.4,17,0.23,Comprador leal frecuente
+C0384,13.7,79.58,3,8,0.42,4,20.6,17,0.21,Comprador leal frecuente
+C0385,4.7,10.31,30,5,0.84,1,14.0,4,0.51,Cazador de ofertas
+C0386,1.4,119.39,189,7,0.45,1,1.6,26,0.49,Cliente dormido
+C0387,3.7,11.48,36,4,0.65,2,9.9,1,0.25,Cazador de ofertas
+C0388,8.8,91.31,5,6,0.31,8,3.0,15,0.25,Comprador impulsivo devolvedor
+C0389,1.1,94.81,279,1,0.33,2,2.6,2,0.79,Cliente dormido
+C0390,7.2,236.57,2,3,0.29,2,7.5,6,0.04,Cliente premium
+C0391,1.0,53.35,108,3,0.14,0,1.0,3,0.79,Cliente dormido
+C0392,3.0,3150.0,40,4,0.7,1,11.0,3,0.55,Error de captura
+C0393,2.8,283.64,11,6,0.21,0,1.6,8,0.1,Cliente premium
+C0394,0.6,83.79,275,3,0.31,0,1.7,0,0.87,Cliente dormido
+C0395,17.2,490.0,3,3,0.05,1,1.0,0,0.03,Atípico real
+C0396,0.7,62.26,221,2,0.02,1,1.1,0,0.68,Cliente dormido
+C0397,11.7,19.74,24,10,0.54,7,17.8,27,0.18,Comprador leal frecuente
+C0398,2.3,31.19,38,6,0.76,1,14.6,9,0.62,Cazador de ofertas
+C0399,8.5,145.7,46,6,0.33,8,18.5,2,0.49,Comprador impulsivo devolvedor
+C0400,3.4,29.62,34,5,0.73,2,20.3,4,0.53,Cazador de ofertas
+C0401,3.7,42.4,26,5,0.22,3,4.0,3,0.25,Cliente premium
+C0402,1.8,71.3,10,8,0.47,3,11.9,31,0.2,Comprador leal frecuente
+C0403,7.0,120.0,15,7,0.25,35,20.0,12,0.45,Error de captura
+C0404,13.8,48.35,9,11,0.21,1,14.0,28,0.11,Comprador leal frecuente
+C0405,0.5,312.31,34,7,0.05,1,4.8,13,0.4,Cliente premium
+C0406,1.7,24.51,41,2,0.79,0,17.5,6,0.33,Cazador de ofertas
+C0407,4.0,47.99,132,1,0.88,2,12.7,3,0.49,Cazador de ofertas
+C0408,0.5,47.43,220,1,0.43,0,2.6,1,0.7,Cliente dormido
+C0409,9.9,36.93,12,11,0.31,1,22.2,30,0.24,Comprador leal frecuente
+C0410,5.4,89.11,8,6,0.71,5,16.1,15,0.24,Comprador leal frecuente
+C0411,2.0,8.66,52,4,0.65,0,12.1,7,0.45,Cazador de ofertas
+C0412,1.0,51.5,179,3,0.48,1,1.6,0,0.57,Cliente dormido
+C0413,4.8,190.81,40,4,0.05,0,5.8,1,0.04,Cliente premium
+C0414,0.5,100.99,130,1,0.15,1,1.5,1,0.58,Cliente dormido
+C0415,1.3,93.07,10,10,0.0,4,16.4,20,0.31,Comprador leal frecuente
+C0416,7.6,122.75,22,10,0.42,6,11.3,10,0.5,Comprador impulsivo devolvedor
+C0417,0.7,58.19,204,2,0.27,0,1.3,1,0.61,Cliente dormido
+C0418,3.8,135.4,36,5,0.28,9,21.7,15,0.38,Comprador impulsivo devolvedor
+C0419,1.1,84.69,151,1,0.1,1,4.2,1,0.43,Cliente dormido
+C0420,10.0,29.83,1,10,0.33,3,24.9,31,0.1,Comprador leal frecuente
+C0421,1.0,54.14,151,2,0.41,0,0.5,4,0.83,Cliente dormido
+C0422,5.5,279.43,31,5,0.16,1,4.6,6,0.23,Cliente premium
+C0423,2.9,203.81,37,1,0.07,0,6.1,6,0.14,Cliente premium
+C0424,3.5,365.56,44,6,0.03,1,1.8,1,0.09,Cliente premium
+C0425,5.0,149.57,36,4,0.12,6,21.8,6,0.56,Comprador impulsivo devolvedor
+C0426,1.6,29.55,55,3,0.57,0,11.1,4,0.38,Cazador de ofertas
+C0427,8.9,110.18,3,9,0.4,5,26.9,12,0.55,Comprador impulsivo devolvedor
+C0428,3.0,13.63,47,5,0.8,0,18.7,3,0.52,Cazador de ofertas
+C0429,1.2,41.41,292,1,0.23,1,2.8,0,0.77,Cliente dormido
+C0430,9.6,70.14,7,11,0.17,3,19.8,8,0.58,Comprador leal frecuente
+C0431,3.7,262.76,7,4,0.07,1,6.4,12,0.02,Cliente premium
+C0432,55.0,40.0,3,6,0.4,2,14.0,10,0.3,Error de captura
+C0433,2.7,16.65,38,5,0.76,0,10.0,4,0.52,Cazador de ofertas
+C0434,13.9,75.85,7,6,0.43,2,18.7,21,0.19,Comprador leal frecuente
+C0435,1.3,38.69,54,6,0.09,1,13.2,8,0.45,Cazador de ofertas
+C0436,2.1,325.48,33,3,0.2,0,0.7,0,0.11,Cliente premium
+C0437,0.6,33.85,274,8,0.42,7,2.1,0,0.85,Cliente dormido
+C0438,1.6,43.21,271,3,0.09,0,2.2,1,0.68,Cliente dormido
+C0439,1.0,50.0,220,2,0.3,0,168.0,1,0.6,Error de captura
+C0440,3.2,139.88,28,6,0.07,0,6.7,13,0.16,Cliente premium
