@@ -2,7 +2,7 @@
 
 Ingeniería de Software · 7mo semestre · Docente: Isaac Torres · Autor: Alejandro Villena
 
-**Video demostrativo:** [ver en OneDrive](https://liveespochedu-my.sharepoint.com/:v:/g/personal/neyser_villena_espoch_edu_ec/IQANEAhb5MZ7RqFz7SCqWxLvAWZv-7SgedL9QixMuh1X1O0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=J1x7gu)
+**Video demostrativo:** [ver en OneDrive](https://liveespochedu-my.sharepoint.com/:v:/g/personal/neyser_villena_espoch_edu_ec/IQANEAhb5MZ7RqFz7SCqWxLvAWZv-7SgedL9QixMuh1X1O0?e=J1x7gu)
 
 Segmentación de clientes **sin etiquetas** con K-Means y DBSCAN sobre un **dataset propio** de 440 clientes
 (432 tras limpieza) generado a partir de 5 arquetipos coherentes con ruido realista.
