@@ -14,6 +14,7 @@ Segmentación de clientes **sin etiquetas** con K-Means y DBSCAN sobre un **data
 | `data/clientes_ecommerce_con_cluster.csv` | Dataset limpio con las columnas `cluster`, `dbscan` y `segmento` |
 | `figuras/` | Todas las gráficas: boxplots, pair plot, codo + silhouette, heatmap de centroides, PCA, k-distancias, DBSCAN |
 | `requirements.txt` | Dependencias |
+| `informe/Informe_Tarea2_Aprendizaje_No_Supervisado.pdf` | Informe PDF de la tarea |
 
 ## Cómo ejecutarlo
 
